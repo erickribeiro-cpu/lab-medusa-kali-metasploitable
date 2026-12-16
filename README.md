@@ -53,6 +53,7 @@ Partilhas identificadas no servidor Samba: `print$`, `tmp`, `opt`, `IPC$`, `ADMI
 
 ## Evidências e Ficheiros do Repositório
 
-* `README.md`: documentação do laboratório e recomendações de segurança.
-* Wordlists e saídas de teste (`users.txt`, `smb_users.txt`, `senhas_spray.txt`, `enum4_output.txt`, etc.).
-* `images/` *(opcional)*: capturas de ecrã dos comandos executados e dos resultados obtidos.
+## Evidências e Ficheiros do Repositório
+
+* `README.md`: documentação do laboratório, comandos executados, resultados obtidos e recomendações de segurança.
+* Wordlists, saídas de enumeração e capturas de tela foram mantidas localmente e não versionadas no repositório para evitar a exposição de credenciais e detalhes do ambiente de teste.
